@@ -2,7 +2,7 @@
 
 > **Componente retirado de producción:** este documento describe la primera
 > versión de la flota. La configuración actual usa LiteLLM; ver
-> [despliegue.md](despliegue.md).
+> [despliegue.md](despliegue.md). Consulta el [piloto de Canvas con OmniRoute](canvas-omniroute.md) para retomar esa combinación en laboratorio.
 
 OmniRoute es el gateway de modelos de esta plataforma. Se ejecuta en Docker,
 expone una API compatible con OpenAI y decide qué proveedor disponible atiende
